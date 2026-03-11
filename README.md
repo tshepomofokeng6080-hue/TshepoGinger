@@ -1,2 +1,2 @@
-# TshepoGinger
+# TshepoGTester
 Software testing 
